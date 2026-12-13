@@ -11,10 +11,10 @@
 
 #### 💌 [Love Album](https://love-album.com?ref=github)
 **Wedding photo sharing via QR code. Guests add photos without installing anything.**
-- 📊 8,000+ albums created, 227,000+ photos, 100+ weddings per season
-- 📱 Web, iOS and Android, sold in France, Germany and Belgium
+- 📊 250,000+ photos, 1000+ weddings per season
+- 📱 Web, iOS and Android
 - 🧩 Live slideshow (SSE), audio/video guestbook, in-app QR card editor, auto-generated printed photo books
-- 🧪 Pricing and paywall A/B tests, PostHog funnels, Stripe + RevenueCat
+- 🧪 Pricing and paywall A/B tests, PostHog, Stripe + RevenueCat
 - 💻 Next.js, React Native/Expo, Postgres/Prisma, Backblaze B2, Hetzner + Coolify, Cloudflare
 
 #### 💼 Joeb (ex-Easy Job Room)
