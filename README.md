@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hey, I'm Farid</h1>
 <p align="center">
-  <b>Full-stack product engineer · TypeScript, React, React Native, Node, Postgres</b><br/>
+  <b>Senior Full-stack product engineer · TypeScript, React, React Native, Node, Postgres</b><br/>
   10+ years building products (Swissquote, Holidu, TeleClinic). Now I build and run my own, end to end.<br/>
   📍 Nyon, Switzerland · <a href="https://farid.rehila.dev">farid.rehila.dev</a>
 </p>
